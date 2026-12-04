@@ -1,7 +1,7 @@
 url: https://api.cloudhub.etas.com/v2/healthcheck
 status: up
 code: 200
-responseTime: 450
-lastUpdated: 2026-12-03T23:04:15.436Z
+responseTime: 308
+lastUpdated: 2026-12-04T23:02:53.188Z
 startTime: 2024-09-30T15:01:49.339Z
 generator: Upptime <https://github.com/upptime/upptime>
