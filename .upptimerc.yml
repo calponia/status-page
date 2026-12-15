@@ -122,11 +122,6 @@ sites:
     expectedStatusCodes:
       - 200
 
-  - name: Statistics
-    url: https://status-gateway.cloudhub.etas.com/v1/status/statistics
-    expectedStatusCodes:
-      - 200
-
   - name: Notifications
     url: https://status-gateway.cloudhub.etas.com/v1/status/notification-hub
     expectedStatusCodes:
