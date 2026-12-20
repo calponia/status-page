@@ -1,7 +1,7 @@
 url: https://status-gateway.cloudhub.etas.com/v1/status/user-inactivity
 status: up
 code: 200
-responseTime: 386
-lastUpdated: 2026-12-19T23:02:12.673Z
+responseTime: 354
+lastUpdated: 2026-12-20T23:03:03.307Z
 startTime: 2025-10-14T09:15:31.703Z
 generator: Upptime <https://github.com/upptime/upptime>
