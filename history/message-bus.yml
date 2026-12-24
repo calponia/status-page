@@ -1,7 +1,7 @@
 url: https://status-gateway.cloudhub.etas.com/v1/status/management-rabbitmq
 status: up
 code: 200
-responseTime: 436
-lastUpdated: 2026-12-23T23:02:30.697Z
+responseTime: 259
+lastUpdated: 2026-12-24T23:03:19.146Z
 startTime: 2024-09-30T15:01:50.183Z
 generator: Upptime <https://github.com/upptime/upptime>
